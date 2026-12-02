@@ -1,0 +1,10 @@
+.env
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/.angular/
+.vs/
+.idea/
+*.user
+.DS_Store
